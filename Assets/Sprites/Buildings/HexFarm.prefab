@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4378014918050779700
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 7.102685
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00000005899807
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 6.4293094
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      propertyPath: m_Name
+      value: HexFarm
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -363336659690107858}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9213792231808331172}
+  m_SourcePrefab: {fileID: 100100000, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+--- !u!1 &3458971834841182053 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 923bb9d415fb85d4db2893e026014546, type: 3}
+  m_PrefabInstance: {fileID: 4378014918050779700}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-363336659690107858
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3458971834841182053}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c26c5baa83a44c54eafe09925af19da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HexTile
+  tileType: 3
+  row: 0
+  col: 0
+  buildingOnTile: {fileID: 0}
+--- !u!114 &9213792231808331172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3458971834841182053}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f580a7578ea93b4a973c57275d2f357, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Building
+  buildingName: "\u0424\u0435\u0440\u043C\u0430"
+  level: 1
+  buildTime: 5
+  currentBuildTime: 0
+  isBuilt: 0
+  isStorage: 0
+  populationIncrease: 0
+  storageWood: 0
+  storageStone: 0
+  storageFood: 0
+  storageGold: 0
+  woodCost: 50
+  stoneCost: 15
+  foodCost: 0
+  goldCost: 0
+  occupiedTile: {fileID: 0}
+  requiredTileType: 4
+  buildProgressBarPrefab: {fileID: 2814460726522509602, guid: 6fc118c92d3073544a7e814d083edfe5, type: 3}
+  progressBarOffset: {x: 0, y: 0.5, z: 0}
+  progressBarWorldScale: 0.01
+  constructionModel: {fileID: 0}
+  builtModel: {fileID: 0}
+  productionInterval: 1
+  passiveProductionAmount: 2
+  clickProductionAmount: 1
+  resourceType: 2
+  upgradeWoodCost: 100
+  upgradeStoneCost: 30
+  upgradeGoldCost: 50
+  requiredPopulationForNextLevel: 2
+  maxWorkers: 1
